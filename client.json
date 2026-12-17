@@ -1,0 +1,11 @@
+{
+  "client_id": "https://beleaf123.github.io/opifex-client-document/client.json",
+  "client_name": "Opifex",
+  "client_uri": "https://beleaf123.github.io/opifex-client-document/",
+  "logo_uri": "https://beleaf123.github.io/opifex-client-document/logo.png",
+  "application_type": "native",
+  "redirect_uris": ["http://127.0.0.1/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
